@@ -4,7 +4,7 @@
   "main": "index.js",
   "license": "MIT",
   "devDependencies": {
-    "@babel/core": "^7.16.5",
+    "@babel/core": "^7.29.6",
     "@storybook/addon-actions": "^6.5.0-alpha.4",
     "@storybook/addon-essentials": "^6.5.0-alpha.4",
     "@storybook/addon-links": "^6.5.0-alpha.4",
